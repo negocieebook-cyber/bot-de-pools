@@ -1,0 +1,24 @@
+{
+  "name": "bot-de-pools",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/index.ts",
+    "dev": "nodemon --ignore db.json --exec node --loader ts-node/esm src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "lowdb": "^7.0.1",
+    "nodemon": "^3.1.11",
+    "telegraf": "^4.16.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
